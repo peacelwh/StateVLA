@@ -1,0 +1,10 @@
+# COLOSSEUM: 20 tasks, 100 demonstrations each, four calibrated RGB-D cameras.
+# Entries not listed here take the defaults of statevla/config.py.
+data:
+  cameras: [front, left_shoulder, right_shoulder, wrist]
+  bounds: [-0.3, -0.5, 0.6, 0.7, 0.5, 1.6]
+train:
+  batch_size: 20        # per GPU; 8 GPUs -> effective batch size 160
+  accumulate: 1
+  steps: 20000
+  learning_rate: 8.0e-5

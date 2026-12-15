@@ -1,0 +1,11 @@
+# GemBench: calibrated keyframes converted with tools/convert_gembench.py.
+# Entries not listed here take the defaults of statevla/config.py.
+data:
+  aug_yaw: 90.0
+model:
+  stage_input: false
+train:
+  batch_size: 20        # per GPU; 8 GPUs -> effective batch size 160
+  accumulate: 1
+  steps: 8050
+  learning_rate: 8.0e-5
